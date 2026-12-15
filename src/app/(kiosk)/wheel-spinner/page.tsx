@@ -117,6 +117,23 @@ function InnerWheelSpinnerPage() {
       showConfetti();
       setWinningSegment(segment);
       setAlertShow(true);
+
+      // Log the successful spin for the default code (31111)
+      try {
+        await fetchPostObj({
+          url: `${baseMypcp}/Spinroulette/insertsuccessspinwheellog`,
+          method: "POST",
+          isValue: true,
+          showErrorToast: false,
+          data: {
+            spinwheel_code: code,
+            dealer_id: dealer_id,
+            option_id: segment?.id,
+          },
+        });
+      } catch (e) {
+        console.error("insertsuccessspinwheellog failed", e);
+      }
     } else {
       const apiData = {
         ContractID: data?.ContractID,
