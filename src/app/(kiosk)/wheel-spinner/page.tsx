@@ -117,25 +117,13 @@ function InnerWheelSpinnerPage() {
       showConfetti();
       setWinningSegment(segment);
       setAlertShow(true);
-
-      // Log the successful spin for the default code (31111)
-      try {
-        await fetchPostObj({
-          url: `${baseMypcp}/Spinroulette/insertsuccessspinwheellog`,
-          method: "POST",
-          isValue: true,
-          showErrorToast: false,
-          data: {
-            spinwheel_code: code,
-            dealer_id: dealer_id,
-            option_id: segment?.id,
-            contrtact_id: data?.ContractID,
-            event_id: selectedCard?.wheel_event?.id,
-          },
-        });
-      } catch (e) {
-        console.error("insertsuccessspinwheellog failed", e);
-      }
+      getActivity({
+        session_id: session_id ?? "",
+        activity: "Spinner Clicked 31111",
+        type: `internal`,
+        dealer_id: dealer_id ?? "",
+        screen_number: selectedScreen?.screen_number,
+      });
     } else {
       const apiData = {
         ContractID: data?.ContractID,
@@ -182,6 +170,24 @@ function InnerWheelSpinnerPage() {
       // setTimeout(() => {
       //   router.push("/spin_code");
       // }, 5000);
+    }
+    // Log the successful spin for the default code (31111)
+    try {
+      await fetchPostObj({
+        url: `${baseMypcp}/Spinroulette/insertsuccessspinwheellog`,
+        method: "POST",
+        isValue: true,
+        showErrorToast: false,
+        data: {
+          spinwheel_code: code,
+          dealer_id: dealer_id,
+          option_id: segment?.id,
+          contrtact_id: data?.ContractID,
+          event_id: selectedCard?.wheel_event?.id,
+        },
+      });
+    } catch (e) {
+      console.error("insertsuccessspinwheellog failed", e);
     }
   };
   const handleWinningClose = () => {
