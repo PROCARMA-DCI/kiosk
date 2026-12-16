@@ -182,7 +182,7 @@ function InnerWheelSpinnerPage() {
           spinwheel_code: code,
           dealer_id: dealer_id,
           option_id: segment?.id,
-          contrtact_id: data?.ContractID,
+          contract_id: data?.ContractID,
           event_id: selectedCard?.wheel_event?.id,
         },
       });
