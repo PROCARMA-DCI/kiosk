@@ -88,7 +88,7 @@ export default function CarouselBanner({
 
       {/* Dots */}
       {data.length > 1 && (
-        <div className="absolute bottom-[100px] left-1/2 -translate-x-1/2 flex gap-3 z-20">
+        <div className="absolute bottom-[100px] left-1/2 -translate-x-1/2 flex items-center gap-2 z-20">
           {data.map((_, index) => (
             <button
               key={index}
@@ -96,8 +96,10 @@ export default function CarouselBanner({
               onClick={() => scrollTo(index)}
               aria-label={`Go to slide ${index + 1}`}
               aria-current={selectedIndex === index ? "true" : "false"}
-              className={`h-[6px] w-[6px] rounded-full transition-all duration-200 ${
-                selectedIndex === index ? "bg-white scale-125" : "bg-white/40"
+              className={`rounded-full transition-all duration-300 ${
+                selectedIndex === index
+                  ? "h-[14px] w-[14px] bg-white shadow-[0_0_4px_rgba(0,0,0,0.5)]"
+                  : "h-[6px] w-[6px] bg-white/50"
               }`}
             />
           ))}
