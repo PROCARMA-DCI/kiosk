@@ -173,6 +173,14 @@
     @apply bg-background text-foreground;
   }
 }
+html,
+body {
+  width: 731px;
+  max-width: 731px;
+  margin-inline: auto;
+  overflow-x: hidden;
+  overscroll-behavior-x: none;
+}
 body {
   font-family: var(--font-avenir), sans-serif;
   font-weight: 400;
@@ -262,7 +270,9 @@ h6 {
     rgba(69, 93, 105, 0) 81.73%
   );
   padding: 4px; /* thickness of border */
-  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
   -webkit-mask-composite: xor;
   mask-composite: exclude;
 }

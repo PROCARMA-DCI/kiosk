@@ -280,7 +280,7 @@ const LayoutInner = ({ children }: any) => {
         setSelectedScreen: setSelectedScreenPersist,
       }}
     >
-      <div className="relative h-screen overflow-auto bg-background w-[731px] mx-auto">
+      <div className="relative h-screen overflow-x-hidden overflow-y-auto overscroll-x-none bg-background w-[731px] max-w-[731px] mx-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         {!loading && !dealer_id ? (
           <div className="relative flex max-w-[731px] w-full min-h-screen flex-col items-center justify-center overflow-hidden m-auto">
             {/* Layer 1: ShaderAnimation at the very bottom */}
@@ -420,7 +420,7 @@ const LayoutInner = ({ children }: any) => {
                       ? undefined
                       : { filter: "url(#black-to-alpha)" }
                   }
-                  className="fixed inset-0 w-full h-full object-cover pointer-events-none"
+                  className="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-[731px] h-full object-cover pointer-events-none"
                   src={getWeatherVideo() ?? ""}
                 />
               </>
