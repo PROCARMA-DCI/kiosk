@@ -3,6 +3,7 @@
 import Autoplay from "embla-carousel-autoplay";
 import useEmblaCarousel from "embla-carousel-react";
 import React from "react";
+import CarouselDots from "./CarouselDots";
 
 type Props = {
   data: { url: string }[];
@@ -88,22 +89,12 @@ export default function CarouselBanner({
 
       {/* Dots */}
       {data.length > 1 && (
-        <div className="absolute bottom-[100px] left-1/2 -translate-x-1/2 flex items-center gap-2 z-20">
-          {data.map((_, index) => (
-            <button
-              key={index}
-              type="button"
-              onClick={() => scrollTo(index)}
-              aria-label={`Go to slide ${index + 1}`}
-              aria-current={selectedIndex === index ? "true" : "false"}
-              className={`rounded-full transition-all duration-300 ${
-                selectedIndex === index
-                  ? "h-[14px] w-[14px] bg-white shadow-[0_0_4px_rgba(0,0,0,0.5)]"
-                  : "h-[6px] w-[6px] bg-white/50"
-              }`}
-            />
-          ))}
-        </div>
+        <CarouselDots
+          count={data.length}
+          activeIndex={selectedIndex}
+          onSelect={scrollTo}
+          className="absolute bottom-[100px] left-1/2 -translate-x-1/2 z-20"
+        />
       )}
     </div>
   );
