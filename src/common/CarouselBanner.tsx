@@ -89,12 +89,28 @@ export default function CarouselBanner({
 
       {/* Dots */}
       {data.length > 1 && (
-        <CarouselDots
-          count={data.length}
-          activeIndex={selectedIndex}
-          onSelect={scrollTo}
-          className="absolute bottom-[100px] left-1/2 -translate-x-1/2 z-20"
-        />
+        // Centred with plain inline styles: the kiosk runs Chrome 101, which
+        // doesn't support the CSS "translate" property Tailwind v4 uses.
+        <div
+          style={{
+            position: "absolute",
+            left: 0,
+            right: 0,
+            bottom: 100,
+            zIndex: 20,
+            display: "flex",
+            justifyContent: "center",
+            pointerEvents: "none",
+          }}
+        >
+          <div style={{ pointerEvents: "auto" }}>
+            <CarouselDots
+              count={data.length}
+              activeIndex={selectedIndex}
+              onSelect={scrollTo}
+            />
+          </div>
+        </div>
       )}
     </div>
   );
