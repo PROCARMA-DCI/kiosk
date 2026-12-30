@@ -176,7 +176,7 @@ export function WeatherBox({ todayWeather, weatherIcon }: any) {
   return (
     <Popover>
       <PopoverTrigger asChild>
-        <div className="flex items-center gap-2 cursor-pointer select-none active:scale-95 transition-transform">
+        <div className="flex items-center gap-2 cursor-pointer select-none active:[transform:scale(0.95)] transition-transform">
           {weatherIcon}
           <div className="flex flex-col items-center">
             <p className="text-sm font-medium">

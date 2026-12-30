@@ -124,7 +124,7 @@ const InnerFeatureCardKaos = () => {
                     <ShowImageHandle
                       src={feature.icon}
                       alt={feature.title}
-                      className="w-[176.73px] h-[178.08px] rounded-[14.9px] transition-all duration-300 hover:scale-105 cursor-pointer object-cover"
+                      className="w-[176.73px] h-[178.08px] rounded-[14.9px] transition-all duration-300 hover:[transform:scale(1.05)] cursor-pointer object-cover"
                       width={500}
                       height={500}
                     />

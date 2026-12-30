@@ -179,7 +179,7 @@ function LoyaltySpinInner() {
                   onClick={handleSubmit}
                   className={`w-full h-[60px]  cursor-pointer py-5 text-lg font-semibold  shadow-md transition-all ${
                     isReady
-                      ? " hover:scale-105 text-white"
+                      ? " hover:[transform:scale(1.05)] text-white"
                       : "bg-gray-300  cursor-not-allowed"
                   }`}
                   style={

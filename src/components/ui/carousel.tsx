@@ -187,8 +187,8 @@ function CarouselPrevious({
       className={cn(
         "absolute size-8 rounded-full",
         orientation === "horizontal"
-          ? "top-1/2 -left-12 -translate-y-1/2"
-          : "-top-12 left-1/2 -translate-x-1/2 rotate-90",
+          ? "top-1/2 -left-12 [transform:translateY(-50%)]"
+          : "-top-12 left-1/2 [transform:translateX(-50%)_rotate(90deg)]",
         className
       )}
       disabled={!canScrollPrev}
@@ -217,8 +217,8 @@ function CarouselNext({
       className={cn(
         "absolute size-8 rounded-full",
         orientation === "horizontal"
-          ? "top-1/2 -right-12 -translate-y-1/2"
-          : "-bottom-12 left-1/2 -translate-x-1/2 rotate-90",
+          ? "top-1/2 -right-12 [transform:translateY(-50%)]"
+          : "-bottom-12 left-1/2 [transform:translateX(-50%)_rotate(90deg)]",
         className
       )}
       disabled={!canScrollNext}

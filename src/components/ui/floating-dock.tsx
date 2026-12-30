@@ -47,7 +47,7 @@ const FloatingDockMobile = ({
         {open && (
           <motion.div
             layoutId="nav"
-            className="absolute left-full top-1/2 -translate-y-1/2 ml-2 flex flex-row gap-2"
+            className="absolute left-full top-1/2 [transform:translateY(-50%)] ml-2 flex flex-row gap-2"
           >
             {items.map((item, idx) => (
               <motion.div
@@ -68,7 +68,7 @@ const FloatingDockMobile = ({
               >
                 <a
                   href={item.href}
-                  className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-50 dark:bg-neutral-900 shadow-md hover:scale-110 transition-transform"
+                  className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-50 dark:bg-neutral-900 shadow-md hover:[transform:scale(1.1)] transition-transform"
                 >
                   <div className="h-4 w-4 text-gray-700 dark:text-gray-200">
                     {item.icon}

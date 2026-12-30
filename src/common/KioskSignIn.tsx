@@ -146,7 +146,7 @@ export default function KioskSignIn() {
                     Username
                   </label>
                   <div className="relative">
-                    <div className="absolute left-6 top-1/2 -translate-y-1/2">
+                    <div className="absolute left-6 top-1/2 [transform:translateY(-50%)]">
                       <UserRound />
                     </div>
                     <input
@@ -170,7 +170,7 @@ export default function KioskSignIn() {
                   </label>
 
                   <div className="relative">
-                    <div className="absolute left-6 top-1/2 -translate-y-1/2">
+                    <div className="absolute left-6 top-1/2 [transform:translateY(-50%)]">
                       <Lock />
                     </div>
 
@@ -186,7 +186,7 @@ export default function KioskSignIn() {
                     <button
                       type="button"
                       onClick={() => setShowPassword(!showPassword)}
-                      className="absolute cursor-pointer duration-300 right-6 top-1/2 -translate-y-1/2 hover:opacity-80 transition-opacity "
+                      className="absolute cursor-pointer duration-300 right-6 top-1/2 [transform:translateY(-50%)] hover:opacity-80 transition-opacity "
                     >
                       {showPassword ? <EyeOff size={28} /> : <Eye size={28} />}
                     </button>
@@ -211,7 +211,7 @@ export default function KioskSignIn() {
                 {/* Sign In Button */}
                 <Button
                   type="submit"
-                  className="w-full cursor-pointer font-semibold hover:opacity-90 active:scale-[0.99] transition-all bg-[#00D1FF] text-[#000000] p-6 text-lg"
+                  className="w-full cursor-pointer font-semibold hover:opacity-90 active:[transform:scale(0.99)] transition-all bg-[#00D1FF] text-[#000000] p-6 text-lg"
                 >
                   Sign In
                 </Button>

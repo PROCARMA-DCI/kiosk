@@ -302,13 +302,13 @@ function InnerWheelSpinnerPage() {
               </div>
             </div>
           </div>
-          <div className="absolute bottom-0 left-1/2 -translate-x-1/2 pointer-events-none z-0">
+          <div className="absolute bottom-0 left-1/2 [transform:translateX(-50%)] pointer-events-none z-0">
             <div className="relative flex items-center justify-center overflow-hidden w-[2200px] h-[60vh]">
               <div className="ellipse-bottom"></div>
             </div>
           </div>
 
-          <div className="fixed bottom-0 left-1/2 -translate-x-1/2 flex justify-center items-end pointer-events-none  overflow-hidden">
+          <div className="fixed bottom-0 left-1/2 [transform:translateX(-50%)] flex justify-center items-end pointer-events-none  overflow-hidden">
             {/* Wrapper: handles size + scaling */}
             <div
               className="relative flex items-center justify-center overflow-hidden   tall-screen origin-center "

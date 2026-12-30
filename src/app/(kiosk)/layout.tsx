@@ -420,7 +420,7 @@ const LayoutInner = ({ children }: any) => {
                       ? undefined
                       : { filter: "url(#black-to-alpha)" }
                   }
-                  className="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-[731px] h-full object-cover pointer-events-none"
+                  className="fixed top-0 left-0 right-0 mx-auto w-full max-w-[731px] h-full object-cover pointer-events-none"
                   src={getWeatherVideo() ?? ""}
                 />
               </>

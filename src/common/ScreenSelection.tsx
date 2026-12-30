@@ -31,7 +31,7 @@ export default function ScreenSelection({
               key={screen.screen_number}
               type="button"
               onClick={() => onSelect(screen)}
-              className="w-full cursor-pointer font-semibold hover:opacity-90 active:scale-[0.99] transition-all bg-[#00D1FF] text-[#000000] p-6 text-lg"
+              className="w-full cursor-pointer font-semibold hover:opacity-90 active:[transform:scale(0.99)] transition-all bg-[#00D1FF] text-[#000000] p-6 text-lg"
             >
               {screen.name}
             </Button>

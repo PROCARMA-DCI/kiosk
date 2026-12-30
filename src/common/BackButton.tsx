@@ -171,7 +171,7 @@ const BackButton = ({
     dealer_id && (
       <div
         ref={ref}
-        className="fixed md:absolute left-0 top-1/2 -translate-y-1/2 z-50"
+        className="fixed md:absolute left-0 top-1/2 [transform:translateY(-50%)] z-50"
       >
         <div className="relative flex items-center">
           <motion.button
@@ -179,7 +179,7 @@ const BackButton = ({
             className={cn(
               "flex items-center justify-center rounded-r-full bg-[#00244C99]",
               " text-primary-foreground shadow-lg",
-              "hover:shadow-xl hover:scale-105",
+              "hover:shadow-xl hover:[transform:scale(1.05)]",
               "transition-all duration-200 ease-out",
               "p-2 h-20 w-6",
             )}

@@ -82,7 +82,7 @@ export const LoaderTwo = () => {
         }}
         // @ts-ignore
         transition={transition(0.4)}
-        className="h-4 w-4 -translate-x-2 rounded-full bg-neutral-200 shadow-md dark:bg-neutral-500"
+        className="h-4 w-4 -ml-2 rounded-full bg-neutral-200 shadow-md dark:bg-neutral-500"
       />
       <motion.div
         initial={{
@@ -93,7 +93,7 @@ export const LoaderTwo = () => {
         }}
         // @ts-ignore
         transition={transition(0.8)}
-        className="h-4 w-4 -translate-x-4 rounded-full bg-neutral-200 shadow-md dark:bg-neutral-500"
+        className="h-4 w-4 -ml-4 rounded-full bg-neutral-200 shadow-md dark:bg-neutral-500"
       />
     </div>
   );
